@@ -1,6 +1,6 @@
 # Aarik Wells · Form & Noise
 
-**Creative Technology & AI-Assisted Tooling** · Toronto, ON · [aarik_w@hotmail.com](mailto:aarik_w@hotmail.com)
+**Creative Technology & AI-Assisted Tooling** · Toronto, ON · [formandnoise@outlook.com](mailto:formandnoise@outlook.com)
 
 I build software tools for creative workflows I want to take part in—bookbinding imposition, multi-deliverable art production, vector tracing, latent-space control, and CAD automation.
 
@@ -49,4 +49,4 @@ Autonomous coding harness that pairs two competing LLM providers as Test Author 
 ## Contact
 
 Open to roles in creative technology, AI tooling, workflow prototyping, and systems QA (Toronto or remote).  
-Email: [aarik_w@hotmail.com](mailto:aarik_w@hotmail.com)
+Email: [formandnoise@outlook.com](mailto:formandnoise@outlook.com)
