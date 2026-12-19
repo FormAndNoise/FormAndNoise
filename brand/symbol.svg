@@ -1,9 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
-     stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
-  <!-- Form: open architectural calibration frame (2u corner radius, 20x20 optical bounds) -->
-  <path d="M 14.5 4.25 H 6.25 A 2 2 0 0 0 4.25 6.25 V 17.75 A 2 2 0 0 0 6.25 19.75 H 19.75"/>
-  <!-- Noise: geometric oscilloscope signal pulse emerging from Form -->
-  <path d="M 8 12 H 9.75 L 11.75 7.75 L 14.75 16.25 L 16.75 12 H 19.75"/>
+     stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Form: open architectural partial frame (2u corner radius, 20x20 optical bounds) -->
+  <path d="M 14.5 3.75 H 5.75 A 2 2 0 0 0 3.75 5.75 V 18.25 A 2 2 0 0 0 5.75 20.25 H 20.25" stroke-width="1.75"/>
+  <!-- Monogram: architectural FN -->
+  <path d="M 8 16 V 9.25 A 1.25 1.25 0 0 1 9.25 8 H 11.75" stroke-width="1.65"/>
+  <line x1="8" y1="12" x2="11" y2="12" stroke-width="1.65"/>
+  <path d="M 14.25 16 V 8 L 19 16 V 8" stroke-width="1.65"/>
   <!-- Family fingerprint: single solid circular state pip (2.5u diameter, House Metal #D45500) -->
-  <circle cx="19" cy="4.25" r="1.25" fill="#D45500" stroke="none"/>
+  <circle cx="19.25" cy="3.75" r="1.25" fill="#D45500" stroke="none"/>
 </svg>
