@@ -6,6 +6,14 @@ I build software tools for creative workflows I want to take part in—bookbindi
 
 I lead the product direction, requirements and acceptance criteria, prompts, workflow design, testing, and remediation. AI systems generate the implementation; I do not hand-write the source code. I test builds against real creative tasks, log concrete failures, and direct fixes—often bringing in independent models to audit for blind spots. Those reviews add another check, not a guarantee.
 
+<p align="center">
+  <a href="https://github.com/FormAndNoise/Cartouche/releases/tag/v0.1.0">
+    <img src="assets/cartouche_workspace.png" alt="Cartouche desktop workspace showing fixed deliverable socket grid, lock states, and ComfyUI generator panel" width="96%" />
+  </a>
+  <br />
+  <em><a href="https://github.com/FormAndNoise/Cartouche">Cartouche</a> desktop workspace (Tauri 2, React 19, Rust, SQLite) — <a href="https://github.com/FormAndNoise/Cartouche/releases/tag/v0.1.0">Download v0.1.0 installers (Windows, macOS, Linux)</a></em>
+</p>
+
 ---
 
 ## Featured Projects
@@ -27,13 +35,13 @@ Desktop hot-folder utility (Python, Tkinter, PyMuPDF) that reorders sequential P
 
 ### [Pantograph](https://github.com/FormAndNoise/Pantograph) — Dependency-Free Batch Raster-to-Vector Pipeline
 Windows batch image preprocessor, ICO round-tripper, and raster-to-vector tracer pairing a CustomTkinter GUI with a zero-dependency Rust engine (`vpipe-cli`) outputting SVG, PDF, or EPS.
-- **Status**: Working source build and Windows PyInstaller packager (`build_release.ps1`); 3 of 5 Rust unit tests in `test_vectors.rs` are currently queued for remediation.
+- **Status**: Working source build and Windows PyInstaller packager (`build_release.ps1`); all 5 Rust engine unit tests pass locally and in GitHub Actions CI.
 - **My role**: Product direction, pipeline stage design, batch testing, and remediation.
 
-### [Pair Programmer](https://github.com/FormAndNoise/pair-programmer) — Cross-Vendor Ping-Pong TDD Agent Harness
-Autonomous coding harness that pairs two competing LLM providers as Test Author and Implementer inside a path-confined or Docker-isolated sandbox, with a Rich TUI and a React + FastAPI dev studio.
-- **Status**: Working CLI/TUI, zero-cost `--mock` sprint demo, and web bridge; 150 `unittest` tests total across 16 files (121 run without Docker, 29 require Docker; see [test instructions](https://github.com/FormAndNoise/pair-programmer#3-run-the-automated-test-suite)).
-- **My role**: Product direction, Outside-In UX contracts, cross-vendor workflow design, testing, and remediation.
+### [Unlimited-SVG Web Workbench](https://github.com/FormAndNoise/unlimited-svg-webui) — Local GPU Workbench for `baidu/Unlimited-SVG`
+Local React + TypeScript web interface and FastAPI/WSL2 inference wrapper for Baidu's MIT-licensed `Unlimited-SVG` model, tuned for 12 GB VRAM with SSE token streaming, loop detection, and isolated SVG rendering.
+- **Status**: Working local workbench verified on RTX 3060 (12 GB VRAM, WSL2 Ubuntu 24.04); 22 backend `pytest` tests and 46 frontend Vitest tests.
+- **My role**: Product direction, VRAM constraints, UI contract, end-to-end inference testing, and remediation.
 
 ---
 
@@ -41,7 +49,7 @@ Autonomous coding harness that pairs two competing LLM providers as Test Author 
 
 | Project | What It Solves | Current Status | License |
 | :--- | :--- | :--- | :---: |
-| **[Colophon](https://github.com/FormAndNoise/Colophon)** | ComfyUI node suite (27 nodes, 9 workflows) for LLM-driven manuscript pagination, art direction, and book typesetting (built on `Big-Idea-Technology/ComfyUI-Book-Tools`). | Working ComfyUI suite; 33 QA audit tests documented in `AUDIT-SUMMARY.md`, sample PDF included. | MIT |
+| **[Colophon](https://github.com/FormAndNoise/Colophon)** | ComfyUI node suite (27 nodes, 9 workflows) for LLM-driven manuscript pagination, art direction, and book typesetting (built on `Big-Idea-Technology/ComfyUI-Book-Tools`). | Working ComfyUI suite; passing GitHub Actions CI (Python 3.11 & 3.12: lint, 27-node smoke test, 33 `pytest` tests); sample PDF included. | MIT |
 | **[Keratin](https://github.com/FormAndNoise/Keratin)** | Model Context Protocol (MCP) bridge connecting Claude and other MCP clients to Rhinoceros 3D 7 (`v0.1.4`: 195 MCP tools indexing 899 RhinoScriptSyntax functions, plus local HTTP/WebSocket mode). | Working Rhino 7 bridge; packaged for PyPI and Rhino Yak; local loopback security guidelines documented. | MIT |
 
 ---
