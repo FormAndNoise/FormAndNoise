@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
+     stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Form: open architectural calibration frame (2u corner radius, 20x20 optical bounds) -->
+  <path d="M 14.5 4.25 H 6.25 A 2 2 0 0 0 4.25 6.25 V 17.75 A 2 2 0 0 0 6.25 19.75 H 19.75"/>
+  <!-- Noise: geometric oscilloscope signal pulse emerging from Form -->
+  <path d="M 8 12 H 9.75 L 11.75 7.75 L 14.75 16.25 L 16.75 12 H 19.75"/>
+  <!-- Family fingerprint: single solid circular state pip (2.5u diameter, House Metal #D45500) -->
+  <circle cx="19" cy="4.25" r="1.25" fill="#D45500" stroke="none"/>
+</svg>
