@@ -4,7 +4,7 @@
 
 I build software tools for creative workflows I want to take part in—bookbinding imposition, multi-deliverable art production, vector tracing, latent-space control, and CAD automation.
 
-I lead the product direction, system constraints, prompts, workflow design, testing, and remediation. AI systems generate the implementation; I do not hand-write the source code. I test builds against real creative tasks, log concrete failures, and direct fixes—often bringing in independent models to audit for blind spots. Those reviews add another check, not a guarantee.
+I lead the product direction, requirements and acceptance criteria, prompts, workflow design, testing, and remediation. AI systems generate the implementation; I do not hand-write the source code. I test builds against real creative tasks, log concrete failures, and direct fixes—often bringing in independent models to audit for blind spots. Those reviews add another check, not a guarantee.
 
 ---
 
@@ -32,7 +32,7 @@ Windows batch image preprocessor, ICO round-tripper, and raster-to-vector tracer
 
 ### [Pair Programmer](https://github.com/FormAndNoise/pair-programmer) — Cross-Vendor Ping-Pong TDD Agent Harness
 Autonomous coding harness that pairs two competing LLM providers as Test Author and Implementer inside a path-confined or Docker-isolated sandbox, with a Rich TUI and a React + FastAPI dev studio.
-- **Status**: Working CLI/TUI, zero-cost `--mock` sprint demo, and web bridge; 150 `unittest` tests across 16 test files.
+- **Status**: Working CLI/TUI, zero-cost `--mock` sprint demo, and web bridge; 150 `unittest` tests total across 16 files (121 run without Docker, 29 require Docker; see [test instructions](https://github.com/FormAndNoise/pair-programmer#3-run-the-automated-test-suite)).
 - **My role**: Product direction, Outside-In UX contracts, cross-vendor workflow design, testing, and remediation.
 
 ---
